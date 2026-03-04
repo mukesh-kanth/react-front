@@ -19,7 +19,7 @@ function App() {
 
     try {
       const res = await axios.post(
-        "http://127.0.0.1:8000/admin_app/api/samples/",
+        "https://django-react-2-ldly.onrender.com/admin_app/api/samples/",
         { name, password }
       );
 
